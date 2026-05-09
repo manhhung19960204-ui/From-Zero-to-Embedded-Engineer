@@ -1,6 +1,6 @@
 # From-Zero-to-Embedded-Engineer
 ## Asynchronous & Event-Driven 
-1. Asynchronous Programming
+### 1. Asynchronous Programming
 General Concept
 Synchronous (Blocking): Traditionally, code executes in a synchronous manner. When you call a function, the CPU waits (idles) until that function completes before moving to the next task.
 
@@ -13,7 +13,7 @@ The Issue (Synchronous): If you use a delay() function or wait for a UART transm
 
 The Solution (Asynchronous): Peripherals are configured to operate independently (often using DMA or Interrupts). The CPU simply issues a "Send this data" command and then immediately returns to processing logic or reading other sensors.
 
-2. Event-Driven Programming
+### 2. Event-Driven Programming
 General Concept
 This is a programming paradigm where the program's execution flow is determined by Events: such as a button press, incoming sensor data, or a timer expiration.
 
@@ -28,7 +28,7 @@ Event Loop: A continuous loop that checks the queue. If an event is present, it 
 
 Tasks/FSM (Finite State Machine): Specific tasks that transition between states based on the received events.
 
-3. The Relationship between Asynchronous and Event-Driven
+### 3. The Relationship between Asynchronous and Event-Driven
 In practical embedded systems (like the AK-mOS you are about to study), these two concepts go hand-in-hand:
 
 Asynchrony is the Execution: You command a sensor to read data without waiting for it.
