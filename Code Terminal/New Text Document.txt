@@ -1,0 +1,2 @@
+Tách cổng ra khỏi ubuntu giả lập
+usbipd detach --busid 1-10
